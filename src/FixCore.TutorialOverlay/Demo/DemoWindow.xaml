@@ -1,0 +1,41 @@
+<Window x:Class="FixCore.TutorialOverlay.Demo.DemoWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:tut="clr-namespace:FixCore.TutorialOverlay"
+        Title="FixCore Tutorial-Maske — Spike"
+        Height="640"
+        Width="1000"
+        Background="#F7F9FB">
+
+    <Window.Resources>
+        <SolidColorBrush x:Key="FixCore.AccentBrush" Color="#168EA0"/>
+        <SolidColorBrush x:Key="PanelBrush" Color="White"/>
+        <SolidColorBrush x:Key="BorderBrush" Color="#D4DEE6"/>
+        <SolidColorBrush x:Key="TextPrimary" Color="#172B3A"/>
+        <SolidColorBrush x:Key="TextSecondary" Color="#587080"/>
+    </Window.Resources>
+
+    <Grid x:Name="RootLayer">
+        <DockPanel>
+            <StackPanel DockPanel.Dock="Left"
+                        Background="White"
+                        Width="220"
+                        Margin="0">
+                <Border x:Name="DashboardNav" Height="44" Margin="10" Background="#F0F3F6" CornerRadius="10" Padding="10">
+                    <TextBlock Text="Dashboard" VerticalAlignment="Center"/>
+                </Border>
+                <Border x:Name="SystemNav" Height="44" Margin="10" Background="#F0F3F6" CornerRadius="10" Padding="10">
+                    <TextBlock Text="System" VerticalAlignment="Center"/>
+                </Border>
+                <Border x:Name="RiskGoNav" Height="44" Margin="10" Background="#F0F3F6" CornerRadius="10" Padding="10">
+                    <TextBlock Text="RiskGo" VerticalAlignment="Center"/>
+                </Border>
+            </StackPanel>
+            <Grid Background="White">
+                <TextBlock Text="Hauptinhalt" FontSize="22" Margin="30" Foreground="#172B3A"/>
+            </Grid>
+        </DockPanel>
+
+        <tut:TutorialOverlay x:Name="Overlay" Visibility="Collapsed"/>
+    </Grid>
+</Window>
