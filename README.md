@@ -1,4 +1,4 @@
-# FixCore Spike: Tutorial-Maske
+# FixCore: Tutorial-Maske
 
 Spike-Repo für die Einstiegs-Tour, die beim ersten Start von FixCore läuft. Vollständiger Plan steht in `konzepte/tutorial-maske.md` im Haupt-Repo `FixCore.org`.
 
@@ -54,7 +54,7 @@ Nicht als NuGet-Referenz — die Dateien werden als Quellcode in `src/FixCore.Ap
 
 - [x] Tag 2 (28.12.2026): Grundgerüst + Haupt-Repo-Integration
 - [ ] Tag 3 (29.12.2026 bzw. 30.12.2026): alle 15 Schritte + „Tour nochmal starten"-Button
-- [ ] Review durch Marco
+- [ ] Review
 
 ## Lizenz
 
